@@ -1,0 +1,16 @@
+# PyCharm 配置
+.idea/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Jupyter 自动生成的缓存
+.ipynb_checkpoints/
+
+# 本地虚拟环境
+.venv/
+
+# 数据集和生成的提交结果
+data/
+submissions/
